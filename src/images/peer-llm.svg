@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="16 15 68 68">
+  <!-- The peer-llm logo without its own tile, since the page puts every
+       logo on a mint tile. The chip is the computer, the four tiles are
+       the devices, and the spark between them is the model they run
+       together. -->
+  <defs>
+    <linearGradient id="device" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34acff"/>
+      <stop offset="1" stop-color="#1595ed"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#0d0d0d" stroke-width="2.6" stroke-linecap="round">
+    <path d="M40 21.5V28M50 21.5V28M60 21.5V28M40 70V76.5M50 70V76.5M60 70V76.5M22.5 39H29M22.5 49H29M22.5 59H29M71 39H77.5M71 49H77.5M71 59H77.5"/>
+    <rect x="29" y="28" width="42" height="42" rx="8" fill="#ecf6ff"/>
+  </g>
+  <g stroke="#0d0d0d" stroke-width="2.2" fill="url(#device)">
+    <rect x="34" y="33" width="9.5" height="9.5" rx="2.6"/>
+    <rect x="56.5" y="33" width="9.5" height="9.5" rx="2.6"/>
+    <rect x="34" y="55.5" width="9.5" height="9.5" rx="2.6"/>
+    <rect x="56.5" y="55.5" width="9.5" height="9.5" rx="2.6"/>
+  </g>
+  <path d="M50 43C50.9 47.4 51.6 48.1 56 49C51.6 49.9 50.9 50.6 50 55C49.1 50.6 48.4 49.9 44 49C48.4 48.1 49.1 47.4 50 43Z" fill="#2778bf" stroke="#0d0d0d" stroke-width="1.8" stroke-linejoin="round"/>
+</svg>

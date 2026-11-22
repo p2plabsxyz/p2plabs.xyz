@@ -7,6 +7,7 @@ import PeerChat from "../images/peerchat.svg";
 import P2PMD from "../images/p2pmd.svg";
 import PeerTunes from "../images/peertunes.svg";
 import HyperdhtMdns from "../images/hyperdht-mdns.svg";
+import PeerLLM from "../images/peer-llm.svg";
 import P2P from "../images/p2p-projects.png";
 
 const MINT = "bg-[#98f9ea]";
@@ -77,6 +78,22 @@ const PROJECTS = [
     cta: "View on GitHub",
     art: <Tile src={HyperdhtMdns} />,
   },
+  {
+    name: "peer-llm",
+    // "peer to peer" stays on one line, so "peer." is never left alone on a line.
+    text: "Run local LLMs from any device by sharing memory and compute, peer\u00a0to\u00a0peer.",
+    more: (
+      <>
+        Models stay private on your own devices. A model too big for one device is split across several, and apps use
+        it through a local <span className="whitespace-nowrap">OpenAI-compatible API</span>.
+      </>
+    ),
+    href: "https://github.com/p2plabsxyz/peer-llm",
+    cta: "View on GitHub",
+    art: <Tile src={PeerLLM} />,
+    // The seventh card would sit alone on the last row, so it fills the row.
+    wide: true,
+  },
 ];
 
 function Arrow() {
@@ -100,15 +117,27 @@ function Arrow() {
 const CARD =
   "group flex overflow-hidden rounded-2xl border border-gray-200 bg-white transition duration-300 hover:-translate-y-1 hover:border-gray-300 hover:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-500 focus-visible:ring-offset-2";
 
-function ProjectCard({ name, text, href, cta, art }) {
+// A wide card spans its whole row, with the art on the left like the P2P Software card.
+function ProjectCard({ name, text, more, href, cta, art, wide }) {
   return (
-    <a className={`${CARD} flex-col`} href={href} target="_blank" rel="noopener noreferrer">
-      <div className="flex aspect-[16/9] items-center justify-center overflow-hidden bg-gradient-to-br from-[#effcf8] to-[#e6f3ff]">
+    <a
+      className={`${CARD} flex-col ${wide ? "sm:col-span-2 sm:flex-row lg:col-span-3" : ""}`}
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <div
+        className={`flex aspect-[16/9] items-center justify-center overflow-hidden bg-gradient-to-br from-[#effcf8] to-[#e6f3ff] ${
+          wide ? "sm:aspect-auto sm:w-72 sm:shrink-0 sm:border-r sm:border-gray-200" : ""
+        }`}
+      >
         {art}
       </div>
       <div className="flex flex-1 flex-col p-6">
         <h3 className="text-lg font-semibold text-gray-900">{name}</h3>
         <p className="mt-2 leading-relaxed text-gray-600">{text}</p>
+        {/* The second line only shows where the card is wide enough for it. */}
+        {more && <p className="mt-2 hidden leading-relaxed text-gray-600 sm:block">{more}</p>}
         <span className="mt-auto inline-flex items-center pt-5 font-medium text-sky-600 group-hover:text-sky-700">
           {cta}
           <Arrow />
