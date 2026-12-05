@@ -51,6 +51,27 @@ test("every project has a card with its link", () => {
   }
 });
 
+test("peer-llm has a card after hyperdht-mdns, with its line, its logo and its GitHub link", () => {
+  renderAt("/");
+  const projects = screen.getByRole("region", { name: "Projects" });
+  const card = within(projects).getByRole("link", { name: /^peer-llm / });
+  expect(card).toHaveAttribute("href", "https://github.com/p2plabsxyz/peer-llm");
+  expect(within(card).getByRole("heading", { level: 3, name: "peer-llm" })).toBeInTheDocument();
+  expect(
+    within(card).getByText("Run local models on your own devices, and join your phones and computers into one AI mesh.")
+  ).toBeInTheDocument();
+  expect(
+    within(card).getByText(
+      "Your devices talk to each other directly, over encrypted connections, with no server in between. Open source."
+    )
+  ).toBeInTheDocument();
+  expect(within(card).getByRole("img")).toHaveAttribute("src", "peer-llm.svg");
+  const names = within(projects)
+    .getAllByRole("heading", { level: 3 })
+    .map((heading) => heading.textContent);
+  expect(names.indexOf("peer-llm")).toBe(names.indexOf("hyperdht-mdns") + 1);
+});
+
 test("the footer spells the email out, links no mail or support, and ends its years at this one", () => {
   renderAt("/");
   const footer = screen.getByRole("contentinfo");
