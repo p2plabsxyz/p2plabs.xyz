@@ -80,14 +80,9 @@ const PROJECTS = [
   },
   {
     name: "peer-llm",
-    // "peer to peer" stays on one line, so "peer." is never left alone on a line.
-    text: "Run local LLMs from any device by sharing memory and compute, peer\u00a0to\u00a0peer.",
-    more: (
-      <>
-        Models stay private on your own devices. A model too big for one device is split across several, and apps use
-        it through a local <span className="whitespace-nowrap">OpenAI-compatible API</span>.
-      </>
-    ),
+    // "AI mesh" and "Open source" stay on one line, so a last word is never left alone on a line.
+    text: "Run local models on your own devices, and join your phones and computers into one AI\u00a0mesh.",
+    more: "Your devices talk to each other directly, over encrypted connections, with no server in between. Open\u00a0source.",
     href: "https://github.com/p2plabsxyz/peer-llm",
     cta: "View on GitHub",
     art: <Tile src={PeerLLM} />,

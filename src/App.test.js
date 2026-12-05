@@ -58,7 +58,12 @@ test("peer-llm has a card after hyperdht-mdns, with its line, its logo and its G
   expect(card).toHaveAttribute("href", "https://github.com/p2plabsxyz/peer-llm");
   expect(within(card).getByRole("heading", { level: 3, name: "peer-llm" })).toBeInTheDocument();
   expect(
-    within(card).getByText("Run local LLMs from any device by sharing memory and compute, peer to peer.")
+    within(card).getByText("Run local models on your own devices, and join your phones and computers into one AI mesh.")
+  ).toBeInTheDocument();
+  expect(
+    within(card).getByText(
+      "Your devices talk to each other directly, over encrypted connections, with no server in between. Open source."
+    )
   ).toBeInTheDocument();
   expect(within(card).getByRole("img")).toHaveAttribute("src", "peer-llm.svg");
   const names = within(projects)
