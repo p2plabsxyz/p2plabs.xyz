@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A Peer-to-Peer Global AI Computer: a peer-to-peer architecture that pools independently owned devices into one AI infrastructure, and peer-llm, its open-source implementation." />
+    <link rel="canonical" href="https://p2plabs.xyz/papers/peer-llm/" />
+    <meta property="og:title" content="A Peer-to-Peer Global AI Computer" />
+    <meta property="og:description" content="A peer-to-peer architecture that pools independently owned devices into one AI infrastructure, and peer-llm, its open-source implementation." />
+    <meta property="og:url" content="https://p2plabs.xyz/papers/peer-llm/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="P2P Labs" />
+    <meta property="og:image" content="https://p2plabs.xyz/papers/peer-llm/preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="First page of the paper A Peer-to-Peer Global AI Computer by Akhilesh Thite, P2P Labs" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="A Peer-to-Peer Global AI Computer" />
+    <meta name="twitter:description" content="A peer-to-peer architecture that pools independently owned devices into one AI infrastructure, and peer-llm, its open-source implementation." />
+    <meta name="twitter:image" content="https://p2plabs.xyz/papers/peer-llm/preview.png" />
+    <meta name="citation_title" content="A Peer-to-Peer Global AI Computer" />
+    <meta name="citation_author" content="Thite, Akhilesh" />
+    <meta name="citation_publication_date" content="2026/12/09" />
+    <meta name="citation_technical_report_institution" content="P2P Labs" />
+    <meta name="citation_language" content="en" />
+    <meta name="citation_abstract_html_url" content="https://p2plabs.xyz/papers/peer-llm/" />
+    <meta name="citation_pdf_url" content="https://p2plabs.xyz/papers/peer-llm/paper.pdf" />
+    <title>A Peer-to-Peer Global AI Computer</title>
+    <style>
+      body { max-width: 39rem; padding: 0 1rem; }
+      pre { overflow-x: auto; -webkit-user-select: all; user-select: all; }
+    </style>
+  </head>
+  <body>
+    <h2>A Peer-to-Peer Global AI Computer</h2>
+    <p>Akhilesh Thite<br />P2P Labs</p>
+    <p>Preprint • 9 Dec 2026 • <a href="paper.pdf">PDF</a> (10 pages)</p>
+
+    <h3>Abstract</h3>
+    <p>Most artificial intelligence runs in the data centers of a few providers, which draw ever more electricity and water and hold the conversations of hundreds of millions of people, while the devices people own grow more capable and sit idle much of the day. This paper presents the Global AI Computer, a peer-to-peer architecture that pools independently owned devices into one AI infrastructure with no central coordinator and runs each request only on the devices it needs. We built its coordination layers as peer-llm, an open-source kit with which a person's devices, phones included, pool their local AI models. Devices connect across the internet wherever they are. They also connect on one local network with no internet at all. Every connection is encrypted end to end, requests stay on the person's own devices unless they allow strangers' devices, and when a device fails mid-answer, the answer carries on from another. A model too large for one device can also be split over several computers. In all 60 runs in which we killed the process or device running an answer, the answer carried on from another device, and against QVAC, exo and prima.cpp, only peer-llm encrypted a split model's traffic between devices.</p>
+
+    <h3>Cite</h3>
+    <pre>@techreport{thite2026peertopeer,
+  author      = {Akhilesh Thite},
+  title       = {A Peer-to-Peer Global AI Computer},
+  institution = {P2P Labs},
+  year        = {2026},
+  month       = dec,
+  url         = {https://p2plabs.xyz/papers/peer-llm/}
+}</pre>
+
+    <h3>Versions</h3>
+    <ul>
+      <li>v1 • 9 Dec 2026</li>
+    </ul>
+  </body>
+</html>
