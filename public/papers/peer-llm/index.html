@@ -34,10 +34,10 @@
   <body>
     <h2>A Peer-to-Peer Global AI Computer</h2>
     <p>Akhilesh Thite<br />P2P Labs</p>
-    <p>Preprint • 9 Dec 2026 • <a href="paper.pdf">PDF</a> (10 pages)</p>
+    <p>Preprint • 20 Dec 2026 • <a href="paper.pdf">PDF</a> (11 pages)</p>
 
     <h3>Abstract</h3>
-    <p>Most artificial intelligence runs in the data centers of a few providers, which draw ever more electricity and water and hold the conversations of hundreds of millions of people, while the devices people own grow more capable and sit idle much of the day. This paper presents the Global AI Computer, a peer-to-peer architecture that pools independently owned devices into one AI infrastructure with no central coordinator and runs each request only on the devices it needs. We built its coordination layers as peer-llm, an open-source kit with which a person's devices, phones included, pool their local AI models. Devices connect across the internet wherever they are. They also connect on one local network with no internet at all. Every connection is encrypted end to end, requests stay on the person's own devices unless they allow strangers' devices, and when a device fails mid-answer, the answer carries on from another. A model too large for one device can also be split over several computers. In all 60 runs in which we killed the process or device running an answer, the answer carried on from another device, and against QVAC, exo and prima.cpp, only peer-llm encrypted a split model's traffic between devices.</p>
+    <p>Most artificial intelligence runs in the data centers of a few providers, which draw ever more electricity and water and hold the conversations of hundreds of millions of people, while the devices people own grow more capable and sit idle much of the day. This paper presents the Global AI Computer, a peer-to-peer architecture that pools independently owned devices into one AI infrastructure with no central coordinator and runs each request only on the devices it needs. We built its coordination layers as peer-llm, an open-source kit with which a person's devices, phones included, pool their local AI models securely and reliably. Devices connect across the internet wherever they are. They also connect on one local network with no internet at all. Every connection is encrypted end to end, requests stay on the person's own devices unless they allow strangers' devices, and when a device fails mid-answer, the answer carries on from another. A model too large for one device can also be split over several computers. On two rented GPUs, a 284-billion-parameter frontier-scale model split across hosts answered at about 40 tokens per second; without speculative decoding on either, the split ran about four times as fast as the model on one of the GPUs with the rest in system memory. When we killed one of the two machines mid-answer, seven times, all eight answers streaming through it finished. In all 60 runs in which we killed the process or device running an answer on our own devices, the answer carried on from another device, and against QVAC, exo and prima.cpp, only peer-llm encrypted a split model's traffic between devices.</p>
 
     <h3>Cite</h3>
     <pre>@techreport{thite2026peertopeer,
@@ -51,7 +51,8 @@
 
     <h3>Versions</h3>
     <ul>
-      <li>v1 • 9 Dec 2026</li>
+      <li><a href="paper.pdf">v2</a> • 20 Dec 2026</li>
+      <li><a href="https://github.com/p2plabsxyz/p2plabs.xyz/blob/da091bea7e5bbedb2af90ace50838729d6aa234a/public/papers/peer-llm/paper.pdf">v1</a> • 9 Dec 2026</li>
     </ul>
   </body>
 </html>
